@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { font-family: -apple-system, system-ui, sans-serif; width: 320px; padding: 12px; margin: 0; color: #222; }
+    h1 { font-size: 13px; margin: 0 0 8px; font-weight: 600; }
+    .doi { font-size: 11px; color: #777; word-break: break-all; margin-bottom: 8px; font-family: monospace; }
+    .hit { margin: 6px 0; padding: 6px 8px; background: #f0f7f0; border-left: 3px solid #2e7d32; border-radius: 3px; }
+    .lib { font-weight: 600; font-size: 12px; }
+    .title { font-size: 11px; color: #555; margin-top: 2px; }
+    .none { color: #666; font-size: 12px; padding: 6px 0; }
+    .footer { margin-top: 10px; padding-top: 8px; border-top: 1px solid #eee; font-size: 11px; color: #888; display: flex; justify-content: space-between; align-items: center; }
+    .footer a { color: #2e7d32; cursor: pointer; text-decoration: none; }
+    .footer a:hover { text-decoration: underline; }
+    .footer .meta { font-size: 10px; }
+  </style>
+</head>
+<body>
+  <h1>Zotero Library Check</h1>
+  <div id="content">Loading…</div>
+  <div class="footer" id="footer" style="display:none">
+    <span class="meta" id="meta"></span>
+    <a id="refresh">Refresh now</a>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

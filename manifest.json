@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "SWT Zotero Library Check",
+  "version": "0.5.1",
+  "description": "Checks if the paper on the current page is in any of your Zotero libraries, including group libraries. Uses the Zotero Web API.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://api.zotero.org/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Zotero Library Check",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "swt.png",
+      "32": "swt.png"
+    }
+  },
+  "icons": {
+    "16": "swt.png",
+    "32": "swt.png",
+    "48": "swt.png",
+    "128": "swt.png"
+  },
+  "options_page": "options.html",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "zotero-library-check@example.com",
+      "strict_min_version": "121.0"
+    }
+  }
+}
